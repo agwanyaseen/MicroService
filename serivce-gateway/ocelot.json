@@ -1,0 +1,23 @@
+{
+  "Routes": [
+    {
+        "UpstreamPathTemplate":"/listing/{everything}",
+        "DownstreamPathTemplate": "/{everything}",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+            { "Host": "listing-service-api-d2b8f2cqdmdnf7gs.centralindia-01.azurewebsites.net","port":443 }
+        ]
+    },
+    {
+        "UpstreamPathTemplate":"/auth/{everything}",
+        "DownstreamPathTemplate": "/{everything}",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+            { "Host": "auth-service-api-aqb9gjh7bjfcbpfu.centralindia-01.azurewebsites.net","port":443 }
+        ]
+    }
+  ],
+  "GlobalConfiguration": { 
+    "BaseUrl": "http://localhost:5016"
+  }
+}
